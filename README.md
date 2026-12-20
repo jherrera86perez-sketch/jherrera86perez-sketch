@@ -1,16 +1,14 @@
-## Hi there 👋
+# Olá, eu sou Javier Herrera Perez 👋
 
-<!--
-**jherrera86perez-sketch/jherrera86perez-sketch** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Desenvolvedor full-stack residente em **Palhoça/SC**, com experiência em construir sistemas reais para pequenas indústrias e comércios na América Latina.
 
-Here are some ideas to get you started:
+## O que eu construo
+- **[Daseo Cloud](https://github.com/jherrera86perez-sketch/daseo-cloud)** — ERP SaaS multi-tenant (vendas, estoque com custo real, produção/BOM e cobranças multi-moeda), com UI em espanhol e português. Demo: https://daseo-cloud.vercel.app
+- **Daseo ERP (desktop)** — ERP de 26 módulos em uso real numa fábrica de detergentes: vendas, estoque, compras, finanças, leitura de extratos bancários em PDF e relatórios fiscais.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Stack
+TypeScript · React · Next.js · Node.js · Python · PostgreSQL/SQLite · Tailwind CSS · APIs REST e webhooks · Integração com WhatsApp Meta API · Git/GitHub
+
+## Contato
+- E-mail: jherrera86perez@gmail.com
+- Localização: Palhoça/SC — disponibilidade para Florianópolis e remoto
